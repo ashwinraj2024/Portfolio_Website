@@ -1,67 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <title>Home | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" href="Images/Portfolio.png">
 </head>
+
 <body>
 
-<header>
-    <h1>Ashwin Raj</h1>
-    <p>Student | Aspiring Data & Web Analyst</p>
 
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="about.html">About</a> |
-        <a href="project.html">Projects</a> |
-        <a href="contact.html">Contact</a>
+    <nav class="navbar">
 
-        <button>Sign In</button>
-        <button>Log Out</button>
+        <div class="logo">
+            <h2>卂</h2>
+        </div>
+
+        <div class="nav_right">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="project.html">Projects</a></li>
+            </ul>
+
+            <button class="contact-btn"><a href="contact.html">CONTACT ME</a></button>
+        </div>
+
     </nav>
 
-</header>
+    <section class="hero">
 
-<main>
-    <section>
-        <h2>Welcome</h2>
+        <div class="hero-left">
 
-        <img src="/IMAGE" alt="Profile Image of Ashwin Raj" width="300">
+            <p class="intro">Hi, I am</p>
 
+            <h1>Ashwin Raj</h1>
+
+            <p class="role">Data Analyst / UI Designer</p>
+
+            <div class="socials">
+                <div class="icon"><a href="mailto:ashwin.raj2024@makers.rishihood.edu.in" target="_blank"><img src="Images/Mail.png" width="37" alt=""></a></div>
+                <div class="icon"><a href="https://github.com/ashwinraj2024" target="_blank"><img src="Images/github.png" width="40" alt=""></a></div>
+                <div class="icon"><a href="https://www.linkedin.com/in/ashwin-raj10/" target="_blank"><img src="Images/linkedin.png" width="37" alt=""></a></div>
+            </div>
+
+        </div>
+
+
+        <div class="hero-right">
+
+            <img src="Images/Portfolio_IMG.png" alt="profile">
+
+        </div>
+
+    </section>
+
+    <section class="info">
+
+        <h3>⚙️ Portfolio in progress...</h3>
+        
         <p>
-            This is the home page of my personal portfolio website. It demonstrates the
-            use of semantic HTML and proper page structure.
+            I'm currently working on adding projects, polishing the design, and improving the overall experience.
         </p>
 
-        <p>
-            I am learning web development and building my skills step by step.
-        </p>
+        <button class="read-btn">READ MORE</button>
+
     </section>
-    <section>
-    <h2>Introduction Video</h2>
-
-    <video controls autoplay muted>
-        <source src="intro.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-    </section>
-    <section>
-    <h2>Recommended Learning Resource</h2>
-
-    <iframe 
-        src="https://www.wikipedia.org" 
-        width="300" 
-        height="200"
-        title="Educational Website">
-    </iframe>
-</section>
-
-
-</main>
-
-
-<footer>
-    <p>© 2026 Ashwin Raj</p>
-</footer>
 
 </body>
+
 </html>
