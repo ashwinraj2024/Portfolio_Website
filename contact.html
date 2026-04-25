@@ -2,9 +2,13 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | Portfolio</title>
     <link rel="stylesheet" href="index.css">
     <link rel="icon" href="Images/Portfolio.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
@@ -24,7 +28,7 @@
                     <li><a href="project.html">Projects</a></li>
                 </ul>
 
-                <button class="contact-btn"><a href="contact.html">CONTACT ME</a></button>
+                <a class="contact-btn" href="contact.html">CONTACT ME</a>
             </div>
 
         </nav>
@@ -43,15 +47,15 @@
                 discuss a project, or just connect.
             </p>
 
-            <form class="contact-form">
+            <form class="contact-form" id="contactForm">
 
-                <input type="text" placeholder="Full Name" required>
+                <input type="text" name="fullName" placeholder="Full Name" required>
 
-                <input type="email" placeholder="Email" required>
+                <input type="email" name="email" placeholder="Email" required>
 
-                <input type="text" placeholder="Subject">
+                <input type="text" name="subject" placeholder="Subject">
 
-                <textarea rows="5" placeholder="Message" required></textarea>
+                <textarea rows="5" name="message" placeholder="Message" required></textarea>
 
                 <button type="submit" class="send-btn">SEND MESSAGE</button>
 
@@ -79,7 +83,7 @@
 
             <div class="footer-socials">
                 <a href="https://github.com/ashwinraj2024" target="_blank"><i class="fa-brands fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/ashwin-raj10/" target="_blank"><i
+                <a href="https://www.linkedin.com/in/ashwinraj10/" target="_blank"><i
                         class="fa-brands fa-linkedin"></i></a>
                 <a href="mailto:ashwin.raj2024@makers.rishihood.edu.in" target="_blank"><i
                         class="fa-solid fa-envelope"></i></a>
@@ -91,6 +95,7 @@
 
     </footer>
 
+    <script src="index.js"></script>
 </body>
 
 </html>
